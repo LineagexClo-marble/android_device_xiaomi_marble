@@ -29,3 +29,6 @@ TARGET_BOOT_ANIMATION_RES := 1080
 
 # official
 IS_OFFICIAL := true
+
+# Inherit private signing keys
+$(call inherit-product-if-exists, vendor/lineage-priv/keys/keys.mk)
